@@ -1,3 +1,5 @@
-Este proyecto consiste en el desarrollo de un programa que gestiona un concesionario que se especializa en la importacion de vehiculos. Esta realizado en java y utiliza java Swing para el diseño de la interfaz grafica, ofreciendo un entorno facil de usar para el usuario. Las funcionalidades permitiran la administracion de la informacion de los verhiculos importados. como modelo, marca, año de fabricacion, precio, pais de origen de cada vehiculo, entre otros. 
+**Concesionario Importador de Vehiculas**
+
+Este proyecto consiste en el desarrollo de un programa que gestiona un concesionario que se especializa en la importación de vehículos. Esta realizado en java y utiliza java Swing para el diseño de la interfaz grafica, Además, será una Aplicación Web ofreciendo un entorno fácil de usar para el usuario. Las funcionalidades permitirán la administración de la información de los vehículos importados. como modelo, marca, año de fabricación, precio, país de origen de cada vehículo, entre otros. 
 
 Desde el programa se podrá registrar, consultar, solicitar un vehículo brindando así la información necesaria sobre el proceso de importación. El objetivo de este proyecto es optimizar la eficiencia del concesionario y mejorar la experiencia de usuario, al darle herramientas para facilitar la gestión del concesionario.
