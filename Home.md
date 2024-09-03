@@ -6,4 +6,4 @@
 | Samuel Bustos  | sbustosm@ucentral.edu.co| Desarrollador|
 
 
-- Este proyecto es una Aplicación web desarrollada en java para la gestión de un concesionario de vehículos importados. Esta diseñado para optimizar las operaciones administrativas del concesionario haciendo este mucho mas eficaz.  
+- Este proyecto consiste en el desarrollo de un programa que gestiona un concesionario que se especializa en la importación de vehículos. Esta realizado en java y utiliza java Swing para el diseño de la interfaz grafica, Las funcionalidades permitirán la administración de la información de los vehículos importados. como modelo, marca, año de fabricación, precio, país de origen de cada vehículo, entre otros. 
