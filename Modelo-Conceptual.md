@@ -2,7 +2,7 @@
 
 
 
-| **Clase**                  | **Descripción**                                                                                                     |
+| **Clase**                  | **Descripción**                                                                                                     | **Observaciones**|
 |----------------------------|---------------------------------------------------------------------------------------------------------------------|
 | **Casa Matriz**            | Representa a la empresa fabricante de los vehículos. Se encarga de gestionar los pedidos y las solicitudes de importación provenientes del concesionario. |
 | **Concesionario Importador** | Actúa como intermediario entre el cliente y la casa matriz. Se encarga de recibir reservas, gestionar la importación de vehículos y coordinar la entrega de los mismos. |
