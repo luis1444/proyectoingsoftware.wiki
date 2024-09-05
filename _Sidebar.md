@@ -1,5 +1,5 @@
 - [Home](Home)
 
 ## Documentación
-- [Descripción del Proyecto](Descripcion-del-Proyecto)
+- [Descripción del Proyecto](Descripción-del-Proyecto)
 - [Modelo Conceptual](Modelo-Conceptual)
