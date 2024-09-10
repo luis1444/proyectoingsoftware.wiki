@@ -1,5 +1,5 @@
 Requerimientos
 | Codigo| Descripcion|  Rol |Usuario Funcional|
 | ------------- | ------------- | -------|-------|
-| Luis Vega  | lvegam3@ucentral.edu.co | Desarrollador |
-| Samuel Bustos  | sbustosm@ucentral.edu.co| Desarrollador|
+| RQ-1 | Visualizar los vehiculos disponibles, sus caracteristicas y precios |  | Cliente|
+| RQ-2  | Seleccionar un vehiculo disponible y reservar su compra| |Cliente|
