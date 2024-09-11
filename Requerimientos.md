@@ -12,8 +12,7 @@ Requerimientos
 | RQ-9 |  |    | Cliente|
 | RQ-10 |  |    | Cliente|
 | RQ-11 |  |    | Cliente|
-| RQ-12 | : Registro y seguimiento de las garantías de cada vehículo vendido.
- |    | Casa Matriz|
+| RQ-12 | : Registro y seguimiento de las garantías de cada vehículo vendido.|    | Casa Matriz|
 | RQ-13 | Generar reportes sobre las ventas y reservas realizadas por los concesionarios importadores. |    | Casa Matriz|
 | RQ-14 | Administración de campañas promocionales o descuentos para los vehículos. |    | Casa Matriz|
 | RQ-15 | Posibilidad de actualizar de manera centralizada las características, precios o disponibilidad de los vehículos. |    | Casa Matriz|
