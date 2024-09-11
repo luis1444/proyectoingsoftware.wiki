@@ -7,9 +7,9 @@ Requerimientos
 | RQ-4 | Descargar un comprobante o resumen de la reserva realizada. |    | Cliente|
 | RQ-5 | Ver el estado de la reserva y la fecha de entrega |    | Cliente|
 | RQ-6 | Permitir al cliente modificar algunos aspectos de la reserva (como la fecha de entrega o el color del vehículo) si es posible. |    | Cliente|
-| RQ-7 |  |    | Cliente|
-| RQ-8 |  |    | Cliente|
-| RQ-9 |  |    | Cliente|
-| RQ-10 |  |    | Cliente|
-| RQ-11 |  |    | Cliente|
+| RQ-7 | Poder asignar manualmente un vehículo específico del inventario a una reserva realizada. |    | Concesionario |
+| RQ-8 | Gestión de pagos fraccionados o en cuotas para los vehículos reservados. |    | Concesionario|
+| RQ-9 |  Poder consultar el historial de transacciones y reservas de cada cliente. |    | Concesionario|
+| RQ-10 |  Proceso para gestionar solicitudes de cancelación de reservas o devoluciones de dinero. |    | Concesionario|
+| RQ-11 |   Conexión con proveedores de logística para coordinar la importación y entrega de vehículos.|    | Concesionario|
 | RQ-12 |  |    | Cliente|
