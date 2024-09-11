@@ -1,9 +1,9 @@
 Requerimientos
 | Código| Descripción|  Rol |Usuario Funcional|
 | ------------- | ------------- | -------|-------|
-| RQ-1 | Visualizar los vehículos disponibles, sus características y precios |    | Cliente|
-|RQ-2| Poder buscar vehículos por características como marca, modelo, año, precio, tipo de combustible, etc.|    |Cliente|
-| RQ-3  | Seleccionar un vehículo disponible y reservar su compra|   |Cliente|
+| RQ-1 | Visualizar los vehículos disponibles, sus características y precios | Cliente   | Cliente|
+|RQ-2| Poder buscar vehículos por características como marca, modelo, año, precio, tipo de combustible, etc.|Cliente    |Cliente|
+| RQ-3  | Seleccionar un vehículo disponible y reservar su compra|  Cliente |Cliente|
 | RQ-4 | Descargar un comprobante o resumen de la reserva realizada. |    | Cliente|
 | RQ-5 | Ver el estado de la reserva y la fecha de entrega |    | Cliente|
 | RQ-6 | Permitir al cliente modificar algunos aspectos de la reserva (como la fecha de entrega o el color del vehículo) si es posible. |    | Cliente|
