@@ -1,7 +1,7 @@
 Requerimientos
 | Código| Descripción|  Rol |Usuario Funcional|
 | ------------- | ------------- | -------|-------|
-| RQ-1 | Visualizar los vehículos disponibles, sus características y precios | Cliente   |Concesionario |
+| RQ-1 | Permitir a los usuarios registrarse ingresando un nombre de usuario único y una contraseña. Además, deberán seleccionar su rol: Cliente, Concesionario Importador o Casa Matriz, lo que definirá las funcionalidades disponibles. Si alguno de los campos no cumple los requisitos, se mostrará un mensaje de error indicando el campo que necesita corrección. | Cliente   |Concesionario |
 |RQ-2| Poder buscar y filtrar vehículos por características como marca, modelo, año, precio, tipo de combustible, etc.|Cliente    |Concesionario|
 | RQ-3  | Seleccionar un vehículo disponible y reservar su compra|  Cliente |Concesionario|
 | RQ-4 | Guardar un comprobante o resumen de la reserva realizada. |Cliente    | Concesionario|
