@@ -13,9 +13,12 @@ Requerimientos
 | RQ-10 | Realizar solicitudes de importación de vehículos al fabricante o casa matriz. El usuario enviara solicitud con los detalles del vehículo requerido y el número de reservas asociadas, gestionando la comunicación entre el concesionario y el fabricante para agilizar el proceso de importación. |Concesionario    | Concesionario|
 | RQ-11 | Confirmar que los pagos correspondientes a la importación de vehículos han sido correctamente recibidos por la casa matriz. Actualizar el estado de importación del vehículo después del pago.  | Concesionario   | Concesionario|
 | RQ-12 |  Notificar al cliente la fecha estimada de entrega de su vehículo reservado. Se actualizara rel estado de la reserva.|Casa Matriz    |Concesionario |
-| RQ-13 | Mostrar un registro vehículos disponibles en el país y los que están en proceso de importación. Esto incluirá la visualización del inventario actual de vehículos en stock, así como el seguimiento de los vehículos que están por llegar, proporcionando información actualizada sobre la disponibilidad y el estado de cada vehículo|Casa Matriz    |Concesionario |
-| RQ-14 | Administración de campañas promocionales o descuentos para los vehículos. |Casa Matriz    |Concesionario |
-| RQ-15 | Posibilidad de actualizar de manera centralizada las características, precios o disponibilidad de los vehículos. | Casa Matriz   |Concesionario |
-|RQ-16|  |Casa Matriz   |Concesionario |
-|RQ-17|  |Casa Matriz   |Concesionario |
-|RQ-18|  |Casa Matriz   |Concesionario |
+| RQ-13 | Mostrar un registro vehículos disponibles en el país y los que están en proceso de importación. Esto incluirá la visualización del inventario actual de vehículos en stock, así como el seguimiento de los vehículos que están por llegar, proporcionando información actualizada sobre la disponibilidad y el estado de cada vehículo. |Casa Matriz    |Concesionario |
+| RQ-14 | Consultar los pedidos realizados por el concesionario, mostrando la cantidad de vehículos solicitados, las marcas, modelos, colores y demás características. |Casa Matriz    |Concesionario |
+
+| RQ-15 | Registrar un nuevo tipo de vehículo. Se solicitaran los datos  incluyendo la marca, modelo, año de fabricación, color, precio, tipo de combustible, país de origen. La información se agregara al catalogo del fabricante para que pueda ser vendido a los concesionarios.  | Casa Matriz   |Concesionario |
+|RQ-16| Verificar la disponibilidad de los vehículos solicitados por el concesionario, mostrando si están en stock o en proceso de fabricación. Se actualizara la información sobre los vehículos disponibles. |Casa Matriz   |Concesionario |
+|RQ-17|Modificar la  información relacionada con las características, precios y disponibilidad de los vehículos. Los cambios realizados se aplicarán al catalogo del concesionario, para mantener la información actualizada  |Casa Matriz   |Concesionario |
+|RQ-18| Confirmar la recepción de las solicitudes de importación realizadas por el concesionario. se actualizara el estado de la importación de los vehículos. |Casa Matriz   |Concesionario |
+|RQ-19|Calcular los impuestos asociados a la importación de vehículos solicitados por el concesionario. Basándose en tipo y el valor del vehículo. Se calculara un resumen del costo total, con impuestos y aranceles.  |Casa Matriz   |Concesionario |
+|RQ-20|Coordinar la entrega del vehículo solicitado al concesionario importador. Se registrara a fecha de salida del vehículo desde la fábrica. Se actualizara el estado de la reserva.  |Casa Matriz   |Concesionario |
