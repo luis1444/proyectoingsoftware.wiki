@@ -16,4 +16,6 @@ Requerimientos
 | RQ-13 | Mostrar un registro vehículos disponibles en el país y los que están en proceso de importación. Esto incluirá la visualización del inventario actual de vehículos en stock, así como el seguimiento de los vehículos que están por llegar, proporcionando información actualizada sobre la disponibilidad y el estado de cada vehículo|Casa Matriz    |Concesionario |
 | RQ-14 | Administración de campañas promocionales o descuentos para los vehículos. |Casa Matriz    |Concesionario |
 | RQ-15 | Posibilidad de actualizar de manera centralizada las características, precios o disponibilidad de los vehículos. | Casa Matriz   |Concesionario |
-|RQ-16|  Gestión de inspecciones y control de calidad antes de enviar los vehículos al concesionario importador.|Casa Matriz   |Concesionario |
+|RQ-16|  |Casa Matriz   |Concesionario |
+|RQ-17|  |Casa Matriz   |Concesionario |
+|RQ-18|  |Casa Matriz   |Concesionario |
