@@ -11,9 +11,9 @@ Requerimientos
 | RQ-8 |Consultar todas las reservas realizadas por los clientes, mostrando los detalles de cada reserva, como el vehículo seleccionado, la fecha de la reserva, el estado actual del proceso, y los datos del cliente. Se vera un historial completo de las reservas para facilitar la gestión y seguimiento por parte del concesionario.  | Concesionario   | Concesionario|
 | RQ-9 |Verificar y confirmar los pagos recibidos por los clientes. Se podrá visualizar el estado de pago. Para poder gestionar la importación del vehículo.   | Concesionario   | Concesionario|
 | RQ-10 | Realizar solicitudes de importación de vehículos al fabricante o casa matriz. El usuario enviara solicitud con los detalles del vehículo requerido y el número de reservas asociadas, gestionando la comunicación entre el concesionario y el fabricante para agilizar el proceso de importación. |Concesionario    | Concesionario|
-| RQ-11 | Conexión con proveedores de logística para coordinar la importación y entrega de vehículos. | Concesionario   | Concesionario|
-| RQ-12 |  Registro y seguimiento de las garantías de cada vehículo vendido.|Casa Matriz    |Concesionario |
-| RQ-13 | Generar reportes sobre las ventas y reservas realizadas por los concesionarios importadores. |Casa Matriz    |Concesionario |
+| RQ-11 | Confirmar que los pagos correspondientes a la importación de vehículos han sido correctamente recibidos por la casa matriz. Actualizar el estado de importación del vehículo después del pago.  | Concesionario   | Concesionario|
+| RQ-12 |  Notificar al cliente la fecha estimada de entrega de su vehículo reservado. Se actualizara rel estado de la reserva.|Casa Matriz    |Concesionario |
+| RQ-13 | Mostrar un registro vehículos disponibles en el país y los que están en proceso de importación. Esto incluirá la visualización del inventario actual de vehículos en stock, así como el seguimiento de los vehículos que están por llegar, proporcionando información actualizada sobre la disponibilidad y el estado de cada vehículo|Casa Matriz    |Concesionario |
 | RQ-14 | Administración de campañas promocionales o descuentos para los vehículos. |Casa Matriz    |Concesionario |
 | RQ-15 | Posibilidad de actualizar de manera centralizada las características, precios o disponibilidad de los vehículos. | Casa Matriz   |Concesionario |
 |RQ-16|  Gestión de inspecciones y control de calidad antes de enviar los vehículos al concesionario importador.|Casa Matriz   |Concesionario |
