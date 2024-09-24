@@ -7,3 +7,6 @@
 ## Analisis
 - [Requerimientos](Requerimientos)
 - [Casos de usos](Casos-de-uso)
+
+## Plan De Pruebas
+ - [Plan De Pruebas](Plan-De-Pruebas)
