@@ -17,6 +17,6 @@
 - **Pruebas de Integración**:
 1. Verificar la integración con el módulo de la casa matriz (intercambio de datos de pedidos y estado de las importaciones).
 - **Pruebas de Usabilidad**:
-Evaluar la facilidad de uso de la interfaz para el concesionario.
+1. Evaluar la facilidad de uso de la interfaz para el concesionario.
 - **Pruebas de Rendimiento**:
 1. Medir el tiempo de respuesta del sistema en diferentes escenarios (carga de pedidos, generación de reportes).
