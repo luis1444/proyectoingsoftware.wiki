@@ -1,4 +1,4 @@
-**Concesionario Importador de Vehiculas**
+**Concesionario Importador de Vehiculos**
 
 Un concesionario especializado en la importación de vehículos necesita optimizar la gestión de la información y el proceso de reserva para mejorar la eficiencia del proceso de compra e importación del vehículo, desde que un cliente realiza una reserva hasta que el concesionario importa y entrega el vehículo. Para resolver el problema de gestión se desarrollara una aplicación en java Utilizando Swing, que facilitar un entorno accesible para los usuarios. Las funcionalidades permitirán la administración de la información de los vehículos importados. como modelo, marca, año de fabricación, precio, país de origen de cada vehículo, entre otros. 
 
