@@ -23,8 +23,8 @@
 
 ### **Alcance**
 --------------------------------------
--Gestión de pedidos de clientes (creación, modificación, cancelación).
--Seguimiento del estado de las importaciones (pedido confirmado, Producto en fabricasion,en tránsito, entregado).
--Actualización de inventario.
--Generación de reportes de ventas y stock.
--Comunicación con la casa matriz (envío y recepción de información).
+- Gestión de pedidos de clientes (creación, modificación, cancelación).
+- Seguimiento del estado de las importaciones (pedido confirmado, Producto en fabricación, en tránsito, entregado).
+- Actualización de inventario.
+- Generación de reportes de ventas y stock.
+- Comunicación con la casa matriz (envío y recepción de información).
