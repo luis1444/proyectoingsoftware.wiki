@@ -10,13 +10,13 @@
 -----------------------------------
 
 - **Pruebas Funcionales**:
-1. Crear, modificar y cancelar pedidos.
-2. Verificar el cálculo correcto de los precios y los impuestos.
-3.Seguir el estado de un pedido desde su creación hasta la entrega.
-4. Generar reportes de ventas por periodo, por modelo, por cliente.
+     1. Crear, modificar y cancelar pedidos.
+     2. Verificar el cálculo correcto de los precios y los impuestos.
+     3.Seguir el estado de un pedido desde su creación hasta la entrega.
+     4. Generar reportes de ventas por periodo, por modelo, por cliente.
 - **Pruebas de Integración**:
-1. Verificar la integración con el módulo de la casa matriz (intercambio de datos de pedidos y estado de las importaciones).
+     1. Verificar la integración con el módulo de la casa matriz (intercambio de datos de pedidos y estado de las importaciones).
 - **Pruebas de Usabilidad**:
-1. Evaluar la facilidad de uso de la interfaz para el concesionario.
+     1. Evaluar la facilidad de uso de la interfaz para el concesionario.
 - **Pruebas de Rendimiento**:
-1. Medir el tiempo de respuesta del sistema en diferentes escenarios (carga de pedidos, generación de reportes).
+     1. Medir el tiempo de respuesta del sistema en diferentes escenarios (carga de pedidos, generación de reportes).
