@@ -10,3 +10,8 @@
 
 ## Plan De Pruebas
  - [Plan De Pruebas](Plan-De-Pruebas)
+
+## Diagramas 
+- [Diagrama UML](Diagrama-UML)
+- [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
+- [Diagrama de Componentes](Diagrama-de-Componentes)
