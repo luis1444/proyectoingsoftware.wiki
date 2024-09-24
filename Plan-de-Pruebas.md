@@ -20,3 +20,11 @@
      1. Evaluar la facilidad de uso de la interfaz para el concesionario.
 - **Pruebas de Rendimiento**:
      1. Medir el tiempo de respuesta del sistema en diferentes escenarios (carga de pedidos, generación de reportes).
+
+### **Alcance**
+--------------------------------------
+-Gestión de pedidos de clientes (creación, modificación, cancelación).
+-Seguimiento del estado de las importaciones (pedido confirmado, Producto en fabricasion,en tránsito, entregado).
+-Actualización de inventario.
+-Generación de reportes de ventas y stock.
+-Comunicación con la casa matriz (envío y recepción de información).
