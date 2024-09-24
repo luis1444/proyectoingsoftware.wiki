@@ -28,3 +28,35 @@
 - Actualización de inventario.
 - Generación de reportes de ventas y stock.
 - Comunicación con la casa matriz (envío y recepción de información).
+
+### **Pruebas**
+-----------------------------------------
+### 1. 
+Nombre del Caso de Uso | CU01: Realizar una reserva
+-- | --
+Descripción de la Prueba | Verificar que el cliente pueda realizar una reserva de un vehículo disponible.
+Precondición | El cliente debe estar registrado y haber iniciado sesión.
+Datos de Entrada | Información del vehículo (modelo, marca, precio) y datos de la reserva (nombre, identificacion).
+Paso a Paso | 1. Iniciar sesión como cliente.2. Seleccionar un vehículo disponible.3. Ingresar los datos requeridos para la reserva.4. Confirmar la reserva.
+Resultado Esperado | El sistema debe registrar la reserva correctamente, mostrar el número de reserva y la confirmación de la misma.
+
+### 2. 
+Nombre del Caso de Uso | Cancelar una reserva
+-- | --
+Descripción de la Prueba | Validar que el cliente pueda cancelar una reserva existente.
+Precondición | El cliente debe tener una reserva activa.
+Datos de Entrada | Número de reserva.
+Paso a Paso | 1. Iniciar sesión como cliente.2. Ir a la sección de reservas.3. Seleccionar la reserva pendiente o confirmada.4. Solicitar la cancelación.
+Resultado Esperado | El sistema debe cancelar la reserva y mostrar una confirmación de la cancelación.
+
+### 3. 
+
+Nombre del Caso de Uso | Iniciar proceso de importación
+-- | --
+Descripción de la Prueba | Verificar que el concesionario pueda iniciar el proceso de importación de un vehículo reservado.
+Precondición | El concesionario debe tener acceso al sistema con una reserva confirmada.
+Datos de Entrada | Detalles del vehículo y datos de importación (país de origen, fecha estimada).
+Paso a Paso | 1. Iniciar sesión como concesionario.2. Seleccionar una reserva confirmada.3. Ingresar el país de origen y la fecha estimada de llegada.4. Confirmar el inicio del proceso de importación.
+Resultado Esperado | El sistema debe actualizar el estado de la reserva e iniciar el proceso de importación, notificando al cliente y al fabricante.
+
+
