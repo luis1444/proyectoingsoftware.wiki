@@ -2,7 +2,7 @@
 | -------------   | ---------------- | -------------- |
 | [CU01](CU01)  |Registrar Usuario| Alta  |
 | [CU02](CU02)  |Iniciar Sesion|Alta|  
-| [CU03](CU03)  |Realizar Reserva|Alta|  
+| [CU03](CU03)  |Reservar Vehiculo|Alta|  
 | [CU04](CU04)  |Cancelar Reserva|Media|
 | [CU05](CU05)  |Consultar estado de reserva|Media |  
 | [CU06](CU06)  |Iniciar proceso de importación|Alta |
