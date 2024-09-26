@@ -1,7 +1,9 @@
 | Requerimientos  | Nombre  | Prioridad |
 | -------------   | ---------------- | -------------- |
-| [CU01](CU01)  |Realizar reserva| Alta  |
-| [CU02](CU02)  |Cancelar reserva|Media |  
+| [CU01](CU01)  |Registrar Usuario| Alta  |
+| [CU02](CU02)  |Iniciar Sesion|Alta|  
+| [CU03](CU03)  |Realizar Reserva|Alta|  
+| [CU04](CU04)  |Cancelar Reserva|Media|
 | [CU03](CU03)  |Consultar estado de reserva|Media |  
 | [CU04](CU04)  |Iniciar proceso de importación|Alta |
 | [CU05](CU05)  |Entregar vehículo     |Alta |
