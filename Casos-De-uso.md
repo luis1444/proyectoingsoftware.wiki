@@ -11,5 +11,4 @@
 | [CU07](CU07)  |Registrar nuevo tipo de vehículo|Alta |
 | [CU08](CU08)  |Verificar disponibilidad de vehiculos|Media |
 | [CU09](CU09)  |Modificar informacion de vehiculos|Baja |
-| [CU010](CU010)  |Calcular impuestos de importacion|Media |
 | [CU011](CU011)  |Exportar Vehiculo          |Alta |
