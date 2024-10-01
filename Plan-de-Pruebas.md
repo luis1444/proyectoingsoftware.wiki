@@ -139,16 +139,8 @@
 | **Paso a Paso** | 1. Iniciar sesión como casa matriz. <br> 2. Acceder al de catálogo de vehículos. <br> 3. Modificar la información del vehículo. |
 | **Resultado Esperado** | El sistema actualiza la información del vehículo y los concesionarios pueden ver la información actualizada. |
 
-### 12. 
-| Nombre del Caso de Uso | CU10: Calcular impuestos de importación |
-|------------------------|----------------------------------------|
-| **Descripción de la Prueba** | Verificar que la casa matriz pueda calcular los impuestos asociados a la importación de vehículos basándose en el tipo y valor del vehículo. |
-| **Precondición** | El concesionario debe haber solicitado la importación de vehículos. |
-| **Datos de Entrada** | Tipo de vehículo, valor del vehículo. |
-| **Paso a Paso** | 1. Iniciar sesión como casa matriz. <br> 2. Acceder a la sección de importación. <br> 3. Calcular los impuestos basados en los datos del vehículo. |
-| **Resultado Esperado** | El sistema genera un resumen del costo total, incluyendo impuestos y aranceles. |
 
-### 13. 
+### 12. 
 
 | Nombre del Caso de Uso | CU11: Entregar vehículo solicitado |
 |------------------------|-----------------------------------|
