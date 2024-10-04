@@ -14,4 +14,3 @@
 ## Diagramas 
 - [Diagrama UML](Diagrama-UML)
 - [Diagrama Casos de Uso](Diagrama-Casos-de-Uso)
-- [Diagrama de Componentes](Diagrama-de-Componentes)
