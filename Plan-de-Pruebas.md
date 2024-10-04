@@ -33,4 +33,4 @@
 ### **Pruebas**
 ----------------------------------------
 
-[FORMATO PLAN DE PRUEBAS CONCESIONARIO](https://github.com/user-attachments/files/17245533/FORMATO.PLAN.DE.PRUEBAS.CONCESIONARIO.docx.pdf)
+[FORMATO PLAN DE PRUEBAS CONCESIONARIO](https://github.com/user-attachments/files/17251633/FORMATO.PLAN.DE.PRUEBAS.Conse.docx.pdf)
