@@ -34,3 +34,4 @@
 ----------------------------------------
 
 [FORMATO PLAN DE PRUEBAS CONCESIONARIO](https://github.com/user-attachments/files/17251633/FORMATO.PLAN.DE.PRUEBAS.Conse.docx.pdf)
+"C:\Users\samue\Downloads\FORMATO PLAN DE PRUEBAS Conse.docx.pdf"
