@@ -32,6 +32,5 @@
 
 ### **Pruebas**
 ----------------------------------------
-[FORMATO PLAN DE PRUEBAS Conse.docx.pdf](https://github.com/user-attachments/files/17895314/FORMATO.PLAN.DE.PRUEBAS.Conse.docx.pdf)
 
-[[FORMATO PLAN DE PRUEBAS CONCESIONARIO FINALIZADO]
+[FORMATO PLAN DE PRUEBAS FINALIZADO Conse.docx.pdf](https://github.com/user-attachments/files/17895320/FORMATO.PLAN.DE.PRUEBAS.FINALIZADO.Conse.docx.pdf)
